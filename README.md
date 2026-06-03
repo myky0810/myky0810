@@ -44,7 +44,7 @@
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=myky0810&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="myky0810's GitHub stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=myky0810&show_icons=true&theme=tokyonight&hide_border=true" alt="myky0810's GitHub stats" height="150" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=myky0810&theme=tokyonight&hide_border=true" alt="myky0810's Streak" height="150" />
 </div>
 <br/>
