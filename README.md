@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+myky0810+👋;Backend+Developer+%7C+Tech+Enthusiast;.NET+%7C+C%23+%7C+SQL;Always+learning+new+things...)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+GBYTE+👋;Backend+Developer+%7C+Tech+Enthusiast;.NET+%7C+C%23+%7C+SQL;Always+learning+new+things...)](https://git.io/typing-svg)
 
 </div>
 
