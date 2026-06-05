@@ -27,6 +27,7 @@
 <div align="center">
 
 ### Languages & Frameworks
+
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -34,7 +35,10 @@
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 
+<br/><br/>
+
 ### Tools & Databases
+
 <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white" alt="Visual Studio" />
@@ -47,10 +51,49 @@
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-git-master-anuraghazras-projects.vercel.app/api?username=myky0810&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="myky0810's GitHub stats" height="150" />
-  <img src="https://github-readme-streak-stats-five.vercel.app/?user=myky0810&theme=tokyonight&hide_border=true" alt="myky0810's Streak" height="150" />
+
+<img 
+  src="https://github-readme-stats.vercel.app/api?username=GBYTE23&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" 
+  alt="GBYTE23's GitHub Stats" 
+  height="170"
+/>
+
+<img 
+  src="https://streak-stats.demolab.com?user=GBYTE23&theme=tokyonight&hide_border=true&card_width=450" 
+  alt="GBYTE23's GitHub Streak" 
+  height="170"
+/>
+
 </div>
+
 <br/>
+
 <div align="center">
-  <img src="https://github-readme-stats-git-master-anuraghazras-projects.vercel.app/api/top-langs/?username=myky0810&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" height="150" />
+
+<img 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=GBYTE23&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" 
+  alt="Top Languages" 
+  height="170"
+/>
+
+</div>
+
+<br/>
+
+## 📫 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/GBYTE23">
+  <img src="https://img.shields.io/badge/GitHub-GBYTE23-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%"/>
+
 </div>
