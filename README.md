@@ -52,15 +52,41 @@
 
 <div align="center">
 
-![GBYTE23's GitHub Stats](https://github-readme-stats.vercel.app/api?username=GBYTE23&show_icons=true&theme=tokyonight&hide_border=true)
+<img 
+  src="https://streak-stats.demolab.com?user=GBYTE23&theme=tokyonight&hide_border=true" 
+  alt="GBYTE23's GitHub Streak" 
+  height="180"
+/>
+
+</div>
 
 <br/>
 
-![GBYTE23's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=GBYTE23&theme=tokyonight&hide_border=true)
+<div align="center">
+
+<img 
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GBYTE23&theme=tokyonight" 
+  alt="GBYTE23's GitHub Profile Details" 
+  width="90%"
+/>
+
+</div>
 
 <br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GBYTE23&layout=compact&theme=tokyonight&hide_border=true)
+<div align="center">
+
+<img 
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GBYTE23&theme=tokyonight" 
+  alt="GBYTE23's GitHub Stats" 
+  height="180"
+/>
+
+<img 
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GBYTE23&theme=tokyonight" 
+  alt="GBYTE23's Top Languages" 
+  height="180"
+/>
 
 </div>
 
